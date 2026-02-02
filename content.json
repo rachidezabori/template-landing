@@ -1,0 +1,192 @@
+{"layoutVariant": "A",
+  "business": {
+    "name": "Plomberie Dupont",
+    "location": "Lyon et agglomération",
+    "activity": "Plomberie & Chauffage",
+    "logo": "https://placehold.co/120x40/0f172a/white?text=Dupont",
+    "tagline": "Votre plombier de confiance depuis 2010"
+  },
+  "nav": {
+    "items": [
+      { "label": "À propos", "href": "#about" },
+      { "label": "Réalisations", "href": "#projects" },
+      { "label": "Services", "href": "#services" },
+      { "label": "Témoignages", "href": "#testimonials" },
+      { "label": "FAQ", "href": "#faq" }
+    ],
+    "ctaLabel": "Demander un devis",
+    "ctaHref": "#contact"
+  },
+  "hero": {
+    "title": "Votre expert en plomberie à Lyon",
+    "subtitle": "Intervention rapide, devis transparent et travail soigné. Nous sommes là pour résoudre vos problèmes de plomberie et chauffage.",
+    "cta": "Demander un devis gratuit",
+    "backgroundImage": "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=1920&q=80",
+    "badge": "Intervention rapide • Devis clair",
+    "responseTime": "Réponse sous 24h • Entreprise locale",
+    "guaranteeTitle": "Devis gratuit",
+    "guaranteeSubtitle": "Sans engagement",
+    "speedTitle": "Intervention rapide",
+    "speedSubtitle": "Créneaux flexibles",
+    "benefits": {
+      "title": "Ce que vous obtenez",
+      "items": [
+        "Un service clair et adapté à votre besoin.",
+        "Des réponses rapides et un suivi sérieux.",
+        "Une expérience pro, simple et rassurante."
+      ]
+    }
+  },
+  "about": {
+    "title": "Une expertise locale au service de votre confort",
+    "paragraphs": [
+      "Depuis plus de 10 ans, nous accompagnons particuliers et professionnels sur Lyon et son agglomération. Notre priorité : vous offrir un service de qualité, dans les délais, avec un vrai suivi.",
+      "Que ce soit pour une fuite d'urgence, l'installation d'une nouvelle chaudière ou la rénovation complète de votre salle de bain, nous mettons notre savoir-faire à votre disposition.",
+      "Entreprise familiale et locale, nous croyons en la proximité et la relation de confiance. Chaque chantier est une opportunité de vous prouver notre sérieux."
+    ],
+    "bullets": [
+      "Plus de 300 interventions réussies",
+      "Garantie décennale et assurance RC pro",
+      "Équipe certifiée QualiPAC",
+      "Disponibilité 7j/7 pour les urgences"
+    ],
+    "image": "https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?w=800&q=80"
+  },
+  "projects": {
+    "title": "Nos réalisations récentes",
+    "items": [
+      {
+        "title": "Rénovation complète salle de bain",
+        "description": "Remplacement baignoire par douche italienne, pose carrelage grand format, installation robinetterie haut de gamme.",
+        "image": "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=600&q=80",
+        "location": "Lyon 6ème",
+        "result": "Client satisfait, projet livré en 5 jours"
+      },
+      {
+        "title": "Installation chaudière gaz condensation",
+        "description": "Dépose ancienne chaudière, installation modèle condensation Viessmann, mise en service et formation client.",
+        "image": "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=600&q=80",
+        "location": "Villeurbanne",
+        "result": "-30% sur la facture énergétique"
+      },
+      {
+        "title": "Dépannage fuite urgente",
+        "description": "Intervention en moins de 2h pour fuite sous évier, remplacement joints et siphon, test étanchéité.",
+        "image": "https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?w=600&q=80",
+        "location": "Caluire",
+        "result": "Problème résolu le jour même"
+      }
+    ]
+  },
+  "services": {
+    "title": "Nos services",
+    "subtitle": "Des prestations claires, pour décider vite et sereinement.",
+    "ctaLabel": "Devis rapide",
+    "items": [
+      {
+        "title": "Dépannage d'urgence",
+        "description": "Fuite d'eau, chaudière en panne, canalisation bouchée ? Nous intervenons rapidement, 7j/7, pour limiter les dégâts."
+      },
+      {
+        "title": "Installation & rénovation",
+        "description": "Salle de bain, cuisine, chauffage : nous gérons votre projet de A à Z avec des matériaux de qualité."
+      },
+      {
+        "title": "Entretien & maintenance",
+        "description": "Entretien annuel chaudière, détartrage, vérification installation : anticipez les pannes et prolongez la durée de vie de vos équipements."
+      }
+    ]
+  },
+  "trust": {
+    "title": "Pourquoi nous faire confiance ?",
+    "points": [
+      "Entreprise locale basée à Lyon depuis 2010",
+      "Devis gratuit et détaillé sous 24h",
+      "Interventions d'urgence 7j/7",
+      "Plus de 300 clients satisfaits",
+      "Garantie décennale et assurances à jour",
+      "Paiement facilité (CB, virement, échelonnement possible)"
+    ]
+  },
+  "testimonials": {
+    "title": "Ce que disent nos clients",
+    "items": [
+      {
+        "name": "Sophie M.",
+        "location": "Lyon 3ème",
+        "text": "Intervention ultra rapide pour une fuite dans la cuisine. Travail propre, prix honnête, je recommande sans hésiter !"
+      },
+      {
+        "name": "Thomas L.",
+        "location": "Villeurbanne",
+        "text": "Rénovation complète de ma salle de bain. Équipe sérieuse, délais respectés, résultat impeccable. Merci !"
+      },
+      {
+        "name": "Marie D.",
+        "location": "Caluire",
+        "text": "Professionnel à l'écoute, devis clair, aucune mauvaise surprise. Je fais appel à eux chaque année pour l'entretien de ma chaudière."
+      }
+    ]
+  },
+  "faq": {
+    "title": "Questions fréquentes",
+    "items": [
+      {
+        "question": "Intervenez-vous en urgence le week-end ?",
+        "answer": "Oui, nous sommes disponibles 7j/7 pour les urgences (fuite, panne de chauffage, etc.). Un supplément peut s'appliquer selon l'heure d'intervention."
+      },
+      {
+        "question": "Le devis est-il vraiment gratuit ?",
+        "answer": "Absolument. Nous nous déplaçons gratuitement pour établir un devis détaillé, sans engagement de votre part."
+      },
+      {
+        "question": "Quels sont vos délais d'intervention ?",
+        "answer": "Pour les urgences : intervention sous 2h dans la plupart des cas. Pour les travaux programmés : nous nous adaptons à votre planning, généralement sous 1 semaine."
+      },
+      {
+        "question": "Proposez-vous des facilités de paiement ?",
+        "answer": "Oui, nous acceptons CB, virement et chèque. Pour les gros chantiers, un échelonnement peut être mis en place sur demande."
+      },
+      {
+        "question": "Êtes-vous assuré et certifié ?",
+        "answer": "Oui, nous disposons d'une garantie décennale, d'une RC professionnelle et de la certification QualiPAC pour les pompes à chaleur."
+      }
+    ]
+  },
+  "finalCta": {
+    "title": "Besoin d'un plombier de confiance ?",
+    "subtitle": "Expliquez votre besoin en 2 minutes. On revient vers vous rapidement.",
+    "button": "Contactez-nous maintenant"
+  },
+  "contact": {
+    "title": "Envoyez-nous un message",
+    "formNote": "Réponse garantie sous 24h maximum",
+    "phone": "04 78 XX XX XX",
+    "phoneLabel": "Téléphone",
+    "email": "contact@plomberie-dupont.fr",
+    "emailLabel": "Email",
+    "whatsapp": "06 12 34 56 78",
+    "whatsappLabel": "WhatsApp",
+    "address": "12 rue de la République, 69002 Lyon",
+    "addressLabel": "Adresse",
+    "openingHours": "Lun-Ven : 8h-18h | Sam : 9h-12h | Urgences 7j/7",
+    "openingHoursLabel": "Horaires",
+    "form": {
+      "namePlaceholder": "Votre nom",
+      "emailPlaceholder": "Votre email",
+      "messagePlaceholder": "Votre message",
+      "submitButton": "Envoyer"
+    }
+  },
+  "footer": {
+    "copyright": "Tous droits réservés"
+  },
+  "theme": {
+    "primaryColor": "#0f172a",
+    "accentColor": "#3b82f6"
+  },
+  "seo": {
+    "title": "Plomberie Dupont - Plombier Lyon | Dépannage & Installation",
+    "description": "Plombier professionnel à Lyon. Dépannage urgence 7j/7, installation, rénovation salle de bain. Devis gratuit sous 24h. +10 ans d'expérience."
+  }
+}
